@@ -1,16 +1,9 @@
 class Solution:
     def plusOne(self, digits: list[int]) -> list[int]:
-        a=""
-        sol=[]
-        for x in digits:
-            a+=str(x)
-        b=int(a)
-        b+=1
-        a=str(b)
-        for y in a:
-            sol.append(int(y))
-        return sol
-
-
-
-        
+        for x in range(len(digits)-1,-1,-1):
+            if digits[x]==9:
+                digits[x]=0
+            else:
+                digits[x]+=1
+                return digits
+        return [1]+digits

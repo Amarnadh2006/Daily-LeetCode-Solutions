@@ -3,13 +3,8 @@ class Solution:
         """
         Do not return anything, modify nums in-place instead.
         """
-        j=0
-        for i in range(len(nums)):
-            if nums[i]!= 0:
-                temp = nums.pop(i)
-                nums.insert(j , temp)
-                j+=1
-        
-
-        
+        for x in nums:
+            if x == 0:
+                nums.remove(x)
+                nums.append(x)
         

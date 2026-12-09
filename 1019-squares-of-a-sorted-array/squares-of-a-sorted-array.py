@@ -1,13 +1,19 @@
 class Solution:
     def sortedSquares(self, nums: list[int]) -> list[int]:
-        f = 0
-        l = len(nums)-1
-        n = []
-        for x in range(len(nums)):
-            if abs(nums[f])>=abs(nums[l]):
-                n.append(abs(nums[f]**2))
-                f+=1
+        output=[]
+        i=0
+        j=len(nums)-1
+        while(i<=j):
+            if i==j:
+                output.insert(0,nums[i]**2)
+                break
+            if nums[i]**2 > nums[j]**2:
+                output.insert(0,nums[i]**2)
+                i+=1
             else:
-                n.append(abs(nums[l]**2))
-                l-=1
-        return n[::-1]
+                output.insert(0,nums[j]**2)
+                j-=1
+        return output
+            
+
+        

@@ -7,7 +7,7 @@ class Solution:
             if i==j:
                 output.insert(0,nums[i]**2)
                 break
-            if nums[i]**2 > nums[j]**2:
+            if abs(nums[i]) > abs(nums[j]):
                 output.insert(0,nums[i]**2)
                 i+=1
             else:

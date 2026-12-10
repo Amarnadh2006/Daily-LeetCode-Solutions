@@ -15,6 +15,7 @@ class Solution(object):
         for i in nums[::-1]:
             suf.insert(0,x)
             x*=i
+
         for i in range(len(nums)):
             nums[i] = pre[i]*suf[i]
         return nums

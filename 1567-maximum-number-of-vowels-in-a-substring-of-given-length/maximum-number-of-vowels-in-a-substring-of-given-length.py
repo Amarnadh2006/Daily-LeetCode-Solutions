@@ -1,7 +1,7 @@
 class Solution:
     def maxVowels(self, s: str, k: int) -> int:
         res = 0
-        vowels = {'a','e','i','o','u'}
+        vowels ="aeiou"
         l = 0
         temp=0
 

@@ -4,13 +4,18 @@ class Solution:
         Do not return anything, modify nums in-place instead.
         """
 
-        for i in range(1,len(nums)):
-            for j in range(1,len(nums)-i+1):
-                if nums[j] < nums[j-1]:
-                    nums[j],nums[j-1]=nums[j-1],nums[j]
+        z,o = 0,0
+        t = len(nums)-1
+
+        while o<=t:
+            if nums[o] == 0:
+                nums[o],nums[z] = nums[z],nums[o]
+                o+=1
+                z+=1
+            elif nums[o] == 1:
+                o+=1
+            else:
+                nums[o],nums[t] = nums[t],nums[o]
+                t-=1
         return nums
-
-
-
-        
         
